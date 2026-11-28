@@ -1,0 +1,5 @@
+interface:
+  display_name: "Derive, Don't Explain"
+  short_description: "Guide derivation instead of lecturing, with optional mastery drills"
+policy:
+  allow_implicit_invocation: true
