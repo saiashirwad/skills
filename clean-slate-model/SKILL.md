@@ -77,6 +77,6 @@ Close with a **Top bet**—the single highest-leverage model change to tackle fi
 
 ### 6. Follow-through (after the user picks)
 
-- To stress-test invariants, transitions, and migration edge cases on a chosen direction, invoke `grilling`.
-- To explore radically different state or interface shapes for a chosen boundary, invoke `codebase-design` and follow its `DESIGN-IT-TWICE.md` parallel sub-agent pattern.
+- To stress-test invariants, transitions, and migration edge cases on a chosen direction, read `~/.agents/skills/grilling/SKILL.md` and follow it.
+- To explore radically different state or interface shapes for a chosen boundary, read `~/.agents/skills/codebase-design/SKILL.md` and follow its `DESIGN-IT-TWICE.md` parallel sub-agent pattern.
 - Once the **system of record** settles, offer to run Steps 2–5 on downstream wire DTOs, read models, and client stores to prune remaining **cascades**.

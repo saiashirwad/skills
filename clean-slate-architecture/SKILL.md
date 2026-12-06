@@ -77,5 +77,5 @@ Close with a **Top bet**—the single highest-leverage **collapse** to tackle fi
 
 ### 6. Follow-through (after the user picks)
 
-- To stress-test failure modes, trust boundaries, and migration sequencing on a chosen **collapse**, invoke `grilling`.
+- To stress-test failure modes, trust boundaries, and migration sequencing on a chosen **collapse**, read `~/.agents/skills/grilling/SKILL.md` and follow it.
 - Once macro boundaries settle, suggest running `/improve-codebase-architecture` to deepen shallow modules inside the surviving topology.

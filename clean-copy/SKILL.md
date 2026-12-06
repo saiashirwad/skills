@@ -1,6 +1,7 @@
 ---
 name: clean-copy
 description: Cut interface copy that shouldn't exist — redundant captions, unasked reassurance, and bug scar tissue. Use when writing or reviewing any user-facing string (labels, hints, empty states, toasts, confirmations, button text), or when asked to clean up or tighten UI copy.
+disable-model-invocation: true
 ---
 
 # Cleaning copy

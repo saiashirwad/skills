@@ -77,6 +77,6 @@ Close with a **Top bet**—the single highest-leverage structural change to take
 
 ### 6. Follow-through (after the user picks)
 
-- To stress-test edge cases, power-user jobs, and trade-offs on a chosen direction, invoke `grilling`.
-- To sanity-check whether a new conceptual model or interaction flow feels right in practice, invoke `prototype`.
+- To stress-test edge cases, power-user jobs, and trade-offs on a chosen direction, read `~/.agents/skills/grilling/SKILL.md` and follow it.
+- To sanity-check whether a new conceptual model or interaction flow feels right in practice, read `~/.agents/skills/prototype/SKILL.md` and follow it.
 - Once the **core loop** settles, offer to run Steps 2–5 on secondary surfaces (onboarding, settings, admin) to prune remaining **cascades**.

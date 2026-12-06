@@ -1,6 +1,7 @@
 ---
 name: derive-dont-explain
 description: "Guide the user to derive understanding instead of lecturing. Use when they want to internalize a concept, ask 'help me understand' or 'don't give me the answer', are stuck on a problem, share work for learning, say something didn't stick, or ask to be quizzed, drilled, or tutored to mastery. Skip for quick factual lookups."
+disable-model-invocation: true
 ---
 
 # Derive, don't explain

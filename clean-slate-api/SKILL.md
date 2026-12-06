@@ -68,6 +68,6 @@ Close with a **Top bet**—the single highest-leverage break to take first and w
 
 ### 6. Follow-through (after the user picks)
 
-- To stress-test trade-offs and edge cases on a chosen direction, invoke `grilling`.
-- To explore radically different replacement interfaces for a chosen area, invoke `codebase-design` and follow its `DESIGN-IT-TWICE.md` parallel sub-agent pattern.
+- To stress-test trade-offs and edge cases on a chosen direction, read `~/.agents/skills/grilling/SKILL.md` and follow it.
+- To explore radically different replacement interfaces for a chosen area, read `~/.agents/skills/codebase-design/SKILL.md` and follow its `DESIGN-IT-TWICE.md` parallel sub-agent pattern.
 - Once core decisions settle, offer to run Steps 2–5 on the next companion package or subpath with the new core API as ground truth, catching any remaining **cascades**.
