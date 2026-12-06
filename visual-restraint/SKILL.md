@@ -8,7 +8,17 @@ disable-model-invocation: true
 
 Most visual clutter comes from trying to look designed — adding containers, borders, badges, colors, icons, and motion before the underlying structure works. Restraint is not sparseness or a monochrome house style; it is **proportion**: every visible mark earns its place for the job and **register**.
 
-## 1. Match the register first
+## Workflow
+
+Match user involvement to how open the direction is — ask only for taste calls, never for mechanical craft (scales, radii, `tabular-nums`, states):
+
+- **New artifact or major redesign (register is open):**
+  1. **Lock direction first — then stop.** Output a 3-line brief (`Register`, `Focal point`, `Deliberately left out`) and wait for a quick go-ahead or nudge. If two genuinely different directions exist, sketch A vs. B in one line each (or a minimal preview) rather than asking open-ended questions. Skip this pause only when the user already set the direction or asked to go straight to building.
+  2. **Build one restrained pass, inspect the render, and show it.** Omit ornamental scaffolding (unasked eyebrow labels, competing primary actions, decorative glows, invented metric tiles) at the source. Inspect the rendered result — desktop and narrow widths when applicable — fix wrapping, alignment, and spacing flaws you see, then let the user steer by gut reaction (surface at most 1–2 genuine taste trade-offs).
+- **Edit inside an existing surface (register is fixed):** Skip the upfront pause — inherit the host's tokens, density, and quietness, inspect the rendered change, and show it.
+- **Review or trimming:** Inspect the rendered artifact next to its source, walk every visible region down the **subtraction ladder**, and present a short ranked cut list (`location` → excess chrome → quieter replacement) grouped into **clear cuts** and **taste calls**. Leave passing regions untouched, and wait for approval before editing unless the user explicitly asked to trim directly.
+
+## 1. Match the register
 
 - **Editing an existing artifact:** Inherit the host's tokens, density, type scale, and quietness. Blend into the surrounding surface rather than elevating one new component into a louder aesthetic.
 - **Building from scratch:** Match the domain's real density and warmth (a dense workspace, an editorial page, a technical diagram, and a slide deck have different floors). Fix a small type scale and spacing rhythm before styling details.
@@ -35,8 +45,3 @@ Hierarchy must read clearly with color removed. Establish layout, contrast, and 
 ## 5. Preserve affordance (avoid overcorrection)
 
 Restraint makes decoding faster, never harder. Stripping interactive cues until controls look like static text, flattening contrast below legibility, or forcing a stark monospace/brutalist look onto ordinary software replaces loud clutter with quiet friction. Keep clickable things clearly clickable and primary actions unmistakable.
-
-## Working style
-
-- **When building:** Decide the **register**, focal point, and type/spacing scale before writing markup or styles. Omit ornamental scaffolding (unasked eyebrow labels, competing primary actions, decorative glows, invented metric tiles) at the source. Inspect the rendered result — across desktop and narrow widths when applicable — and fix wrapping, alignment, and spacing defects you actually see.
-- **When reviewing or trimming:** Inspect the rendered artifact next to its source. Walk every visible region down the **subtraction ladder** and report each cut or tightening with its location (`file:line` or element), the excess chrome removed, and the quieter signal replacing it. Leave regions that already earn their keep untouched.
