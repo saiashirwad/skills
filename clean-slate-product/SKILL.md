@@ -60,23 +60,33 @@ Run the **Tesler Conservation Check** on every proposed removal: classify where 
 
 _Done when:_ every Step 2 concept, place, mode/setting, and compensating element has an explicit verdict, and every proposed cut passes the **Tesler Conservation Check**.
 
-### 5. Present findings in chat
+### 5. Present findings (decision surface first)
 
-Output directly in chat, ranked by leverage (conceptual model and IA shifts first, screen/mode/setting cuts second). Focus on structural UX sunk costs; omit pixel, spacing, or copy nits unless they expose a conceptual split.
+Skip the preamble and present the **decision surface**, not the full forensic dossier. Keep the chat reply scannable (~1–2 screens): hold back per-finding breadboard essays, exhaustive screen/tooltip cascades, and detailed rollout notes from the initial message—put them in the HTML drawers below and unpack them in chat only when the user drills into a finding.
 
-For each finding, show:
+#### In chat (always)
 
-- **Current surface:** exact places, concepts, modes, or settings involved.
-- **Hidden assumption / smell:** the **implementation model** leak, **local maximum** bias, or unresolved decision keeping it alive.
-- **Dream breadboard & excise diff:** before/after **breadboard** with exact counts of places visited, mode switches, and user decisions.
-- **Tesler check:** where removed complexity goes and proof no active job is dropped.
-- **Cascade:** every screen, setting, onboarding step, tooltip, or modal that disappears with this change.
-- **Habituation / rollout note** *(shipped products only)*: muscle-memory impact and safe transition path.
+1. **IA & concept `diff`:** One compact `diff` block showing dropped or merged places, concepts, modes, settings, and compensating chrome (`-`), clean-slate concepts/places (`+`), and surviving surfaces (unchanged lines).
+2. **Top-bet breadboard diff:** One short before/after **breadboard** for the #1 core job showing the exact reduction in places visited, mode switches, and user decisions.
+3. **Ranked scorecard table:** One row per finding, ranked by leverage (conceptual model and IA shifts first, screen/mode/setting cuts second). Focus on structural UX sunk costs; omit pixel, spacing, or copy nits unless they expose a conceptual split.
+   - Columns: `# | Cut / Shift | Excise Delta | Tesler (where complexity goes) | Gate / Rollout` (`Eliminated`, `Absorbed`, or `Progressive disclosure`, plus any open product call or habituation note).
+4. **Earns its keep:** One compact line naming verified concepts, places, and deliberate **escape hatches** not to cut.
+5. **Gating decisions & Top bet:** Surface any open product calls or habituation trade-offs that branch the IA, state the single highest-leverage **Top bet** (and why), and ask which findings the user wants to pursue, drill into, or turn into issues.
 
-Close with a **Top bet**—the single highest-leverage structural change to take first and why—then ask which findings the user wants to pursue, drill into, or turn into issues.
+#### HTML visual (automatic for 3+ findings or any conceptual-model / IA shift)
+
+Write one focused, self-contained HTML product teardown (e.g., `/tmp/clean-slate-product-<scope>.html` or a scratch path—do not dirty tracked repo files unless asked) with real screen, concept, and action names from Steps 1–4:
+
+- **Before vs. After concept & place map:** Side-by-side map of current screens, tabs, modes, and compensating chrome vs. the 1-concept-1-purpose **Dream Concept Map**; when an open product decision branches the IA, include a toggle between options.
+- **Core-job breadboard strips:** Visual before/after flow strips comparing places visited, mode switches, and user decisions for each Step 1 job.
+- **Verdict cards with forensic drawers:** Compact cards for each finding and "Earns its keep", with the full details (**Current surface**, **Hidden assumption / smell**, **Before/after breadboard**, **Tesler Conservation Check**, **Full cascade** of screens, settings, onboarding steps, tooltips, or modals, **Habituation / rollout note**, and route/file links) tucked inside collapsed `<details>` drawers.
+- Clean visual hierarchy, desktop + mobile layout, no external build step.
+
+Display it immediately: if `html_preview` / `html_render` tools are available, render it inline (`html_preview`, then `html_render`); otherwise open it for the user (`open <path>`).
 
 ### 6. Follow-through (after the user picks)
 
+- When the user asks to drill into a finding, unpack its full card in chat: **Current surface**, **Hidden assumption / smell**, **Dream breadboard & excise diff**, **Tesler check**, **Cascade**, and **Habituation / rollout note** *(shipped products only)*.
 - To stress-test edge cases, power-user jobs, and trade-offs on a chosen direction, read `~/.agents/skills/grilling/SKILL.md` and follow it.
 - To sanity-check whether a new conceptual model or interaction flow feels right in practice, read `~/.agents/skills/prototype/SKILL.md` and follow it.
 - Once the **core loop** settles, offer to run Steps 2–5 on secondary surfaces (onboarding, settings, admin) to prune remaining **cascades**.

@@ -60,22 +60,31 @@ Inspect `src/`, git history, and retry/error-handling code *only now* for two ch
 
 _Done when:_ every Step 2 macro boundary, store, seam, and ADR has an explicit verdict (`earns its keep`, `sunk cost`, or `unverified fence`), every proposed **collapse** has a **Chesterton's Fence** assessment, and every sunk cost maps its full **deletion cascade**.
 
-### 5. Present findings in chat
+### 5. Present findings (decision surface first)
 
-Output directly in chat, ranked by leverage (process, datastore, and protocol collapses first; package and layer collapses second). Focus on macro structural bets; skip file-level refactors inside surviving modules.
+Skip the preamble and present the **decision surface**, not the full forensic dossier. Keep the chat reply scannable (~1–2 screens): hold back file-by-file deletion cascades, ADR deep dives, and line-level citations from the initial message—put them in the HTML drawers below and unpack them in chat only when the user drills into a finding.
 
-For each finding, show:
+#### In chat (always)
 
-- **Current topology:** exact processes, stores, protocols, packages, or seams involved.
-- **Hidden assumption / stale ADR:** the past scale, team split, or platform limit keeping it alive.
-- **Chesterton's Fence check:** verified safe to collapse, or flagged `unverified fence` with the exact question to confirm.
-- **Clean-slate baseline & hop delta:** before/after trace with exact `[Processes, Hops, Serializations, Stores]` reduction.
-- **Deletion cascade:** every downstream package, glue layer, infra config, and local-dev dependency that disappears.
-- **Door type:** `two-way door` (collapse directly) vs. `one-way / stateful door` (needs strangler-fig or inflection-point migration).
+1. **Topology `diff`:** One compact `diff` block showing what collapses (`-`), what replaces it (`+`), and what stays (unchanged lines with their Step 1 load-bearing constraint tag).
+2. **Ranked scorecard table:** One row per finding, ranked by leverage (process, datastore, and protocol collapses first; package and layer collapses second). Skip file-level refactors inside surviving modules.
+   - Columns: `# | Collapse | Impact (hop / store / box delta) | Door | Gate` (`Safe` or the concise `unverified fence` question; Door is `Two-way` or `One-way`).
+3. **Earns its keep:** One compact line naming the verified boundaries not to collapse.
+4. **Gating decisions & Top bet:** Surface the 1–3 `unverified fence` questions that actually branch the plan, state the single highest-leverage **Top bet** (plus the fallback if a gating constraint holds), and ask the user to answer the gates or pick a `#` to drill into or turn into issues.
 
-Close with a **Top bet**—the single highest-leverage **collapse** to tackle first and why—then ask which findings the user wants to pursue, drill into, or turn into issues.
+#### HTML visual (automatic for 3+ findings or any branching gate)
+
+Write one focused, self-contained HTML architecture teardown (e.g., `/tmp/clean-slate-<scope>.html` or a scratch path—do not dirty tracked repo files unless asked) with real system labels and counts from Steps 1–4:
+
+- **Before vs. After topology map:** Side-by-side current vs. clean-slate diagram; when an `unverified fence` branches the plan, include a toggle between branches so the user can see which boxes disappear in each scenario.
+- **Core-flow hop strips:** Visual before/after bars for `[Processes, Hops, Serializations, Stores]` on the highest-tax Step 1 flows.
+- **Verdict cards with forensic drawers:** Compact cards for each finding and "Earns its keep", with the full forensic details (**Current topology**, **Hidden assumption / stale ADR**, **Chesterton's Fence check**, **Before/after hop trace**, **Deletion cascade**, **Door type**, and file links) tucked inside collapsed `<details>` drawers.
+- Clean visual hierarchy, desktop + mobile layout, no external build step.
+
+Display it immediately: if `html_preview` / `html_render` tools are available, render it inline (`html_preview`, then `html_render`); otherwise open it for the user (`open <path>`).
 
 ### 6. Follow-through (after the user picks)
 
+- When the user asks to drill into a finding, unpack its full forensic card in chat: **Current topology**, **Hidden assumption / stale ADR**, **Chesterton's Fence check**, **Before/after hop trace**, **Deletion cascade**, and **Door type**.
 - To stress-test failure modes, trust boundaries, and migration sequencing on a chosen **collapse**, read `~/.agents/skills/grilling/SKILL.md` and follow it.
 - Once macro boundaries settle, suggest running `/improve-codebase-architecture` to deepen shallow modules inside the surviving topology.

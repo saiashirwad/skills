@@ -61,22 +61,32 @@ Inspect internals *only now* for two checks: (1) grep **sync cascades** (`useEff
 
 _Done when:_ every Step 2 entity and slice has an explicit verdict (`keep`, `reshape`, `demote`, `delete`), a concrete **counterexample** where flawed, a traced **sync cascade**, and a **Chesterton's Fence** check.
 
-### 5. Present findings in chat
+### 5. Present findings (decision surface first)
 
-Output directly in chat, ranked by leverage (root entity/lifecycle reshapes first, field/slice demotions second). Focus on structural model flaws; skip cosmetic column-type or naming nits unless they expose a conceptual split.
+Skip the preamble and present the **decision surface**, not the full forensic dossier. Keep the chat reply scannable (~1–2 screens): hold back full DDL/type dumps, exhaustive sync-cascade greps, and line-level citations from the initial message—put them in the HTML drawers below and unpack them in chat only when the user drills into a finding.
 
-For each finding, show:
+#### In chat (always)
 
-- **Current surface:** exact tables, schemas, or state slices involved.
-- **Counterexample / hidden assumption:** the concrete invalid state allowed today (or sync/polish bias keeping it alive).
-- **Clean-slate model:** concise before/after schema or types plus pure derivation.
-- **Sync cascade:** exact downstream sync hooks, guards, triggers, or reconcilers that disappear.
-- **Chesterton's Fence & migration gravity:** what was verified safe to drop, and execution path (`direct replace`, `backfill`, or `expand-and-contract`).
+1. **Model `diff`:** One compact `diff` block showing dropped or demoted tables, columns, flags, or store slices (`-`), clean-slate essential-fact / sum-type shapes (`+`), and surviving shapes (unchanged lines).
+2. **Ranked scorecard table:** One row per finding, ranked by leverage (root entity/lifecycle reshapes first, field/slice demotions second). Focus on structural model flaws; skip cosmetic column-type or naming nits unless they expose a conceptual split.
+   - Columns: `# | Reshape / Cut | Illegal State Blocked | Sync Cascade | Gravity / Fence` (one-line counterexample, what sync glue vanishes, and `direct replace` / `backfill` / `expand-and-contract` plus any unverified Chesterton's Fence).
+3. **Earns its keep:** One compact line naming verified essential facts, **snapshots**, and **concurrency physics** not to touch.
+4. **Gating decisions & Top bet:** Surface any unverified Chesterton's Fences or persistence-gravity calls, state the single highest-leverage **Top bet** (and why), and ask which findings the user wants to pursue, drill into, or turn into issues.
 
-Close with a **Top bet**—the single highest-leverage model change to tackle first and why—then ask which findings the user wants to pursue, drill into, or turn into issues.
+#### HTML visual (automatic for 3+ findings or any root entity/lifecycle reshape)
+
+Write one focused, self-contained HTML model teardown (e.g., `/tmp/clean-slate-model-<scope>.html` or a scratch path—do not dirty tracked repo files unless asked) with real table, type, and slice names from Steps 1–4:
+
+- **Before vs. After model map:** Side-by-side current tables/slices vs. the clean-slate essential-fact model and pure derivation map, tagging items by classification (`essential`, `snapshot`, `concurrency`, `derived → demoted`, `UI → dropped`).
+- **Counterexamples & state transitions:** Concrete schema-valid illegal rows/JSON objects constructible today vs. how the clean-slate constraint or sum type makes them unrepresentable, alongside the Step 3 state-transition table.
+- **Verdict cards with forensic drawers:** Compact cards for each finding and "Earns its keep", with the full details (**Current surface**, **Counterexample / hidden assumption**, **Before/after schema & derivation**, **Full sync cascade**, **Chesterton's Fence & migration gravity**, and file links) tucked inside collapsed `<details>` drawers.
+- Clean visual hierarchy, desktop + mobile layout, no external build step.
+
+Display it immediately: if `html_preview` / `html_render` tools are available, render it inline (`html_preview`, then `html_render`); otherwise open it for the user (`open <path>`).
 
 ### 6. Follow-through (after the user picks)
 
+- When the user asks to drill into a finding, unpack its full card in chat: **Current surface**, **Counterexample / hidden assumption**, **Clean-slate model & derivation**, **Sync cascade**, and **Chesterton's Fence & migration gravity**.
 - To stress-test invariants, transitions, and migration edge cases on a chosen direction, read `~/.agents/skills/grilling/SKILL.md` and follow it.
 - To explore radically different state or interface shapes for a chosen boundary, read `~/.agents/skills/codebase-design/SKILL.md` and follow its `DESIGN-IT-TWICE.md` parallel sub-agent pattern.
 - Once the **system of record** settles, offer to run Steps 2–5 on downstream wire DTOs, read models, and client stores to prune remaining **cascades**.
