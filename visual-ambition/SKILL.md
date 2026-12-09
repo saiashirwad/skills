@@ -80,10 +80,10 @@ _Done when:_ the interactive HTML comparison is visually verified and shown to t
 
 ### 6. Lock direction and hand off (after the user picks)
 
-Capture a concise **Direction Lock** (in chat, or in a doc/issue if requested):
+Capture a concise **Direction Lock** (in chat, or persisted for later implementation as a `DESIGN.md` / tracking issue paired with the winning self-contained interactive HTML reference so future sessions inspect real motion, proportion, and opacity rather than guessing from prose):
 
-1. **The invented object & visual grammar:** spatial anchor, primary representation, and how key states transform in place.
-2. **Signature mechanic & platform path:** the exact interaction physics and the real rendering primitives that execute it.
+1. **The invented object & visual grammar:** spatial anchor, proportions, primary representation, and how key states transform in place.
+2. **Signature mechanic & platform path:** the exact interaction physics, bespoke controls (never drifting back to generic buttons or native sliders), and the real rendering primitives that execute them.
 3. **Anti-retreat guardrails:** the legacy popups, forms, drawers, or chrome that must stay gone when implementation gets non-trivial.
 
 Suggest the fitting next step once locked:
