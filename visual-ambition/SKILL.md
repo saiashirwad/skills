@@ -1,19 +1,23 @@
 ---
 name: visual-ambition
-description: Invent distinctive visual and interaction ideas grounded in what makes a subject interesting. Explore independently or brainstorm with the user, then try the strongest ideas in context.
+description: Help the user see a subject in a new way and develop ambitious visual ideas in any medium, from brainstorming to finished work.
 disable-model-invocation: true
 ---
 
 # Visual Ambition
 
-Find something worth showing. What is fascinating about this subject that the current experience makes hard to see, feel, or do?
+**Help the user see something they might have missed. Aim for a way of seeing the subject that stays with them.**
 
-Get close to the material. Inspect real artifacts and the situation in which someone uses them. Look for a surprising relationship, a judgment an expert makes almost unconsciously, or something people have to reconstruct in their heads. Distinguish what you observed from what you're guessing.
+Start with what the user already sees. Get close to the material and look for a connection that takes their thinking somewhere unexpected. What changes about the whole once you notice it?
 
-**When the user wants to brainstorm together**, bring a discovery and the evidence for it before pitching a solution. Ask a pointed question that draws on their experience and wait. Let their answer change what you explore. Trade observations and rough ideas until there's something worth trying. Otherwise explore independently.
+Let the user make that leap too. In conversation, share the detail that led you there and why it matters. In the work itself, give them a chance to discover it firsthand.
 
-Give competing ideas genuinely different starting points. If they all assume the same thing about what the user wants to see or control, challenge that assumption. Defer implementation concerns while inventing.
+**When brainstorming together**, ask a question about that detail that draws on the user's imagination or experience, then wait. Let their answer change the direction. Otherwise, explore independently.
 
-Find the moment each idea earns its place. What can someone suddenly perceive or accomplish? Would the idea survive swapping in an unrelated subject? If so, dig deeper into the material. Keep the surprise that makes sense once experienced. A quiet design can win.
+Give competing ideas genuinely different starting points. If they all share an assumption about how the subject should appear or what the audience should feel, challenge it. Give the unfamiliar idea room to develop before judging how hard it would be to make.
 
-Share the discovery alongside the idea so the user can challenge either. For an ideas-only request, stop there. Otherwise try the strongest directions in working sketches with realistic content and surroundings. Let the user experience the decisive moment. Check that the underlying data and platform support it, test the interaction, and show the result. Preserve what made the chosen direction compelling through implementation.
+What can this medium do especially well? Make a concrete visual choice that takes advantage of it. Imagine swapping in an unrelated subject. If the idea loses nothing, look for a stronger connection to this one.
+
+Aim for an extraordinary idea. If the first thought feels familiar, keep looking. Judge the work by what someone can now notice, feel, understand, or do. A subtle shift in perception can carry the whole piece.
+
+For ideas alone, make each direction vivid enough to imagine. Otherwise, use the tools available to create the requested work. When an idea is hard to judge in words, try it in the medium before dismissing it. Preserve what made it compelling as you refine it.
