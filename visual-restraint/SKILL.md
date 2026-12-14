@@ -10,13 +10,9 @@ Most visual clutter comes from trying to look designed — adding containers, bo
 
 ## Workflow
 
-Match user involvement to how open the direction is — ask only for taste calls, never for mechanical craft (scales, radii, `tabular-nums`, states):
+Inherit the visual language of an existing surface. When the direction is open, make a considered choice and surface only trade-offs that need the user's taste. If the user wants to choose first, show what distinguishes the alternatives.
 
-- **New artifact or major redesign (register is open):**
-  1. **Lock direction first — then stop.** Output a 3-line brief (`Register`, `Focal point`, `Deliberately left out`) and wait for a quick go-ahead or nudge. If two genuinely different directions exist, sketch A vs. B in one line each (or a minimal preview) rather than asking open-ended questions. Skip this pause only when the user already set the direction or asked to go straight to building.
-  2. **Build one restrained pass, inspect the render, and show it.** Omit ornamental scaffolding (unasked eyebrow labels, competing primary actions, decorative glows, invented metric tiles) at the source. Inspect the rendered result — desktop and narrow widths when applicable — fix wrapping, alignment, and spacing flaws you see, then let the user steer by gut reaction (surface at most 1–2 genuine taste trade-offs).
-- **Edit inside an existing surface (register is fixed):** Skip the upfront pause — inherit the host's tokens, density, and quietness, inspect the rendered change, and show it.
-- **Review or trimming:** Inspect the rendered artifact next to its source, walk every visible region down the **subtraction ladder**, and present a short ranked cut list (`location` → excess chrome → quieter replacement) grouped into **clear cuts** and **taste calls**. Leave passing regions untouched, and wait for approval before editing unless the user explicitly asked to trim directly.
+Inspect the render at relevant sizes and fix issues you see. For a review, prioritize the cuts that most improve comprehension and distinguish those from matters of taste.
 
 ## 1. Match the register
 

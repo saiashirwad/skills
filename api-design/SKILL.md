@@ -116,6 +116,5 @@ const getUser = (id: string) => userClient.getUser(id)
 
 ### Auditing an existing codebase
 
-- Pin a commit SHA, then fan out fast read-only workers. Slice by lens (one or two principles per pass, plus failure-mode passes when hunting live bugs), by module or area, or a mix; codebase size decides. Let passes overlap: **convergence** on the same spot is a strong ranking signal.
-- Each worker verifies in the real code, tries to **disprove** each finding first (a guard, a test, or a comment that makes it intentional), and reports at most ~6 so nothing pads.
-- A stronger model drops false positives and groups the survivors into small, focused refactors. Done when every finding cites file and line at the pinned SHA and survived disproof.
+- Identify the revision or working changes under review. Check findings against callers, guards, tests, and intentional trade-offs. Look for evidence that would disprove each one.
+- Prioritize problems that show up under several principles. Cite the relevant code and show how the proposed change improves a real call site.

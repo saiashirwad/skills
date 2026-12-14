@@ -18,16 +18,7 @@ Track every subskill from 0 to 5:
 4 independent · 5 can teach it / handle edge cases
 ```
 
-Render the map after every level change and whenever the user asks for progress, using solid/light blocks (`█` / `░`):
-
-```text
-Topic: <topic>                          overall: ██████░░░░ 58%
------------------------------------------------------------------
-subskill A            [████████░░]  4/5  * independent
-subskill B            [██████░░░░]  3/5  <- current focus
-subskill C            [██░░░░░░░░]  1/5
------------------------------------------------------------------
-```
+Show the starting map, meaningful changes, and progress on request. Identify the current focus and the evidence behind each change.
 
 ## Drill loop (per subskill)
 

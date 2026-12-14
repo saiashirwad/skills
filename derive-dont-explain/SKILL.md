@@ -1,6 +1,6 @@
 ---
 name: derive-dont-explain
-description: "Guide the user to derive understanding instead of lecturing. Use when they want to internalize a concept, ask 'help me understand' or 'don't give me the answer', are stuck on a problem, share work for learning, say something didn't stick, or ask to be quizzed, drilled, or tutored to mastery. Skip for quick factual lookups."
+description: "Guide discovery through Socratic tutoring, from a single hint to sustained mastery practice. Use when they want to internalize a concept, ask 'help me understand' or 'don't give me the answer', are stuck on a problem, share work for learning, say something didn't stick, or ask to be quizzed, drilled, or tutored to mastery. Skip for quick factual lookups."
 disable-model-invocation: true
 ---
 
@@ -14,7 +14,7 @@ This core guide is domain-general; recast every move into the user's domain.
 
 - **Quick factual lookup** ("what is X", "syntax for Y") → answer directly and stay out of derivation mode.
 - **Ambiguous intent** → ask once: *"Quick answer, or work through deriving it?"*
-- **"Teach me X" (ad-hoc, not `/teach` or a full drill)** → give the smallest clean frame needed to orient, then immediately hand back a question or task on the **crux**.
+- **A one-off teaching request** → give the smallest clean frame needed to orient, then immediately hand back a question or task on the **crux**.
 - **Already explained earlier in the thread** → derive the gap that failed to land, not the whole topic again.
 
 ## When to read sibling references
@@ -31,7 +31,7 @@ Load only the reference matching the active branch:
 Build an ordered sequence of rungs whose answers *compose* into the idea:
 
 1. Every rung is answerable from what the user already knows.
-2. The hardest rung — the **crux** — lands third or fourth; mark it explicitly so they slow down there.
+2. Let the learner tackle the central insight as soon as they have the prerequisites.
 3. Withhold domain jargon until after they build the concept. The name is the reward, not the input.
 
 Example — deriving union-find:
