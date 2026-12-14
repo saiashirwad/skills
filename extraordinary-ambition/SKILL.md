@@ -21,4 +21,8 @@ Exercise taste. What makes this possibility worth caring about? An extraordinary
 
 Keep the original objective intact unless the user chooses to change it. Offer a more ambitious direction as a choice.
 
-If a discovery calls for deeper work, draw selectively on `visual-ambition` for how it could be experienced, `clean-slate` for what should exist, or `first-principles` to test a technical limit. Each can be used independently.
+If a discovery calls for deeper work, read and follow only the guides that apply.
+
+- Use [Visual Ambition](../visual-ambition/SKILL.md) to explore how people could experience the idea.
+- Use [Clean Slate](../clean-slate/SKILL.md) to reconsider what should exist.
+- Use [First Principles](../first-principles/SKILL.md) to test a technical limit.

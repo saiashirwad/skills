@@ -14,4 +14,4 @@ Challenge contradictions with a real case that breaks. Let each answer retire qu
 
 ## With docs
 
-When the user asks for documentation, follow the project's conventions and use the domain-modeling skill if available. Bring terminology conflicts into the relevant round with a concrete example. Update GLOSSARY.md as meanings settle. Propose an ADR only for a decision that is hard to reverse, surprising without context, and involves a real trade-off. Keep tentative answers out of durable records.
+When the user asks for documentation, follow the project's conventions. If available, read and follow `~/.agents/skills/domain-modeling/SKILL.md`. Bring terminology conflicts into the relevant round with a concrete example. Update GLOSSARY.md as meanings settle. Propose an ADR only for a decision that is hard to reverse, surprising without context, and involves a real trade-off. Keep tentative answers out of durable records.
