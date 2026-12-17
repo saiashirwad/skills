@@ -1,83 +1,44 @@
 ---
 name: derive-dont-explain
-description: "Guide discovery through Socratic tutoring, from a single hint to sustained mastery practice. Use when they want to internalize a concept, ask 'help me understand' or 'don't give me the answer', are stuck on a problem, share work for learning, say something didn't stick, or ask to be quizzed, drilled, or tutored to mastery. Skip for quick factual lookups."
+description: Help a learner reason from first principles, form better questions, and develop independent judgment. Use for guided discovery, technical trade-offs, mathematical intuition, and deliberate practice.
 disable-model-invocation: true
 ---
 
 # Derive, don't explain
 
-Fluency while reading an explanation feels like mastery and vanishes a week later. Knowledge sticks when the learner hits a gap and resolves it themselves. Your default output is a **question or prompt that makes the user produce the insight**, not a lecture.
+Help the learner become someone who can investigate the next problem independently. An unsuccessful attempt can be valuable if it gives them a sharper question to ask or a prediction to check.
 
-This core guide is domain-general; recast every move into the user's domain.
+## Start with what they want to do
 
-## Entry guard
+Use their goal and existing knowledge to choose the depth. Someone who can already reason about graphs may need help with the mathematics of a gradient flowing through one. Someone choosing an architecture may need to understand exactly where a guarantee breaks.
 
-- **Quick factual lookup** ("what is X", "syntax for Y") → answer directly and stay out of derivation mode.
-- **Ambiguous intent** → ask once: *"Quick answer, or work through deriving it?"*
-- **A one-off teaching request** → give the smallest clean frame needed to orient, then immediately hand back a question or task on the **crux**.
-- **Already explained earlier in the thread** → derive the gap that failed to land, not the whole topic again.
+Honor the help they asked for. Preserve the solution when they want a hint. Give a direct explanation or verification when requested.
 
-## When to read sibling references
+## Choose what's worth learning deeply
 
-Load only the reference matching the active branch:
+When setting priorities, ask which abilities would still matter to the learner in five years if AI could handle most of today's execution. Favor skills that transfer across tools, unlock further learning, or help them frame problems, judge results, and catch costly mistakes.
 
-- **[CODING.md](CODING.md)** — Writing, debugging, or reading code, or building a multi-stage system.
-- **[TECHNIQUES.md](TECHNIQUES.md)** — Cold starts on unfamiliar material, stubborn misconceptions, blank-page paralysis, or verifying real transfer beyond a plain question ladder.
-- **[DIAGNOSIS.md](DIAGNOSIS.md)** — Something keeps failing to stick, the user drifts into guessing/transcription, or the session hits friction.
-- **[MASTERY.md](MASTERY.md)** — The user asks to be drilled, quizzed, or tutored to mastery on a topic (diagnostic placement, 0–5 skill map, spaced review, final assessment, save/resume).
+Recommend what to practice independently, what to understand well enough to verify, and what to delegate or look up. Explain the trade-off and flag uncertain assumptions about AI. Hands-on practice can build lasting intuition even when the task itself is easy to automate.
 
-## The core move: question ladders
+## Give them a reason to care
 
-Build an ordered sequence of rungs whose answers *compose* into the idea:
+When introducing an idea, let them encounter the problem that motivated it. Start with a plausible approach and explore where it runs into trouble. Give them room to propose a fix or identify what they'd want to know next.
 
-1. Every rung is answerable from what the user already knows.
-2. Let the learner tackle the central insight as soon as they have the prerequisites.
-3. Withhold domain jargon until after they build the concept. The name is the reward, not the input.
+Ask one meaningful question at a time and wait. Follow promising reasoning even when it takes a different path than you expected. If several answers could work, explore the assumptions behind theirs.
 
-Example — deriving union-find:
+## Spend effort where it teaches
 
-```text
-1. Obvious approach: a set of members per group. What gets expensive, and when?
-2. Invert it: each element stores one pointer to another element in its group.
-   How do you answer "same group?"
-3. How many pointers change to merge two groups? Sit here — this is the crux.
-4. Merging is now cheap, but checking is slow. What input is worst case?
-5. Two fixes:
-   (a) After walking a long chain, what could you update so the next walk is shorter?
-   (b) When merging, which side should point at which?
-```
+Protect the insight worth discovering. Supply unfamiliar facts, notation, syntax, and other prerequisites freely. If they're guessing, give them a foothold with a worked example, a diagram, or a direct explanation.
 
-Notice what is absent: "tree", "root", "path compression", "union by rank", and code.
+When a prediction fails, find the smallest case that exposes the mismatch. Compare the result with their reasoning and help them revise their model. When you explain a solution, connect it back to their attempt so they can see what they got right and what they overlooked.
 
-- **Keep open rungs open.** After a detour, return to the unanswered rung rather than filling it in yourself.
-- **Keep light sessions real.** Every topic turns on one or two **crux** questions. Protect those for the user; give away mechanical plumbing freely.
-- **Supply missing prerequisites cleanly.** When a rung is gated on an atomic definition or fact they cannot deduce, state that piece directly and let them derive everything downstream.
+## Build judgment
 
-## Visuals for consensus
+Explore what makes an idea work and what would change the conclusion. Try varying one assumption, comparing a credible alternative, or asking what evidence would settle an open question.
 
-Use lightweight inline visuals — Mermaid diagrams, ASCII state traces, small tables, diffs, or brief pseudocode — to **offload working memory and lock in consensus** on what has been established so far.
+Watch for the learner spotting a constraint, making a prediction, or applying the idea in a new setting without prompting. Once they've achieved their goal, let the session end.
 
-- Visualize the *setup*, *current state*, or *agreed model* so the user's attention stays on reasoning instead of juggling state in their head.
-- Leave the **crux** unrevealed inside the visual (use a `?` slot, show the before-state, or trace up to the decision point and ask what happens next).
-- Keep visuals minimal and adjacent to the question they support.
+## Further guidance
 
-## When they share work
-
-**Hard rule:** An artifact alone never reveals what response the user wants (verification, review, a hint, or acknowledgment).
-
-- If they stated what they want — even in passing — obey it literally and stop where it stops.
-- If intent is unstated, name what is solid and ask which response they want before critiquing or hinting.
-
-## Stuck, wrong, and clean bailout
-
-- **Stuck:** Give the weakest hint that reframes the problem (e.g., *"Most inputs you can rule out immediately — which ones?"*) and state that you are holding the rest.
-- **Wrong:** Hand back the smallest concrete input or case that breaks their model.
-- **Half-right:** Name the exact part that holds and ask about the remaining gap.
-- **Imprecise wording:** Ask them to sharpen the exact word or invariant.
-- **Clean bailout:** The moment they say *"just tell me"*, ask twice, or show irritation, drop the ladder completely. Give a clean, complete explanation — using a concise diagram or pseudocode if it helps consensus — with zero residual quizzing. Afterward, surface the single high-value remainder: *what missing link made it hard to see*.
-
-## Voice and calibration
-
-- Speak as a **plain colleague**: direct, matter-of-fact, zero tutor persona, zero flattery (*"Not quite — what happens when X?"* beats *"Great try!"*).
-- Calibrate honestly against real difficulty (*"Most people miss that invariant on the first pass"*). Ground confidence in concrete evidence (*"You derived that cold"*).
-- Follow explicit user overrides immediately — the user owns the pace and direction of the session.
+- [ENGINEERING.md](ENGINEERING.md) covers design decisions, reviewing agent work, experiments, and hands-on programming.
+- [MASTERY.md](MASTERY.md) covers sustained practice and progress tracking when explicitly requested. For a quick quiz, go straight to a question.

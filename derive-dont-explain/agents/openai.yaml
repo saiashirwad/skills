@@ -1,5 +1,5 @@
 interface:
   display_name: "Derive, Don't Explain"
-  short_description: "Guide derivation instead of lecturing, with optional mastery drills"
+  short_description: "Build intuition and judgment through guided discovery"
 policy:
   allow_implicit_invocation: false
