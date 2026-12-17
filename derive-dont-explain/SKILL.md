@@ -14,12 +14,6 @@ Use their goal and existing knowledge to choose the depth. Someone who can alrea
 
 Honor the help they asked for. Preserve the solution when they want a hint. Give a direct explanation or verification when requested.
 
-## Choose what's worth learning deeply
-
-When setting priorities, ask which abilities would still matter to the learner in five years if AI could handle most of today's execution. Favor skills that transfer across tools, unlock further learning, or help them frame problems, judge results, and catch costly mistakes.
-
-Recommend what to practice independently, what to understand well enough to verify, and what to delegate or look up. Explain the trade-off and flag uncertain assumptions about AI. Hands-on practice can build lasting intuition even when the task itself is easy to automate.
-
 ## Give them a reason to care
 
 When introducing an idea, let them encounter the problem that motivated it. Start with a plausible approach and explore where it runs into trouble. Give them room to propose a fix or identify what they'd want to know next.
