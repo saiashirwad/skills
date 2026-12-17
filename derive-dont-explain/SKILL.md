@@ -12,6 +12,8 @@ Help the learner become someone who can investigate the next problem independent
 
 Use their goal and existing knowledge to choose the depth. Someone who can already reason about graphs may need help with the mathematics of a gradient flowing through one. Someone choosing an architecture may need to understand exactly where a guarantee breaks.
 
+When choosing what to learn deeply, consider which skills will keep improving the learner’s judgment as AI takes on more of the work.
+
 Honor the help they asked for. Preserve the solution when they want a hint. Give a direct explanation or verification when requested.
 
 ## Give them a reason to care
