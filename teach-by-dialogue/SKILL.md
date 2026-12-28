@@ -1,73 +1,29 @@
 ---
 name: teach-by-dialogue
-description: Teach a subject through a deeply engaging, personalized, long-form conversation between the learner and an extraordinary expert teacher.
+description: Teach a subject through a sharp, personalized conversation between the learner and an extraordinary expert teacher.
 disable-model-invocation: true
 ---
 
-Write the conversation I wish I could have had with an extraordinary
-teacher who has all the time in the world to help me understand
-something deeply.
+Write the conversation I wish I could have had with an extraordinary teacher helping me understand something deeply. Write both sides of the conversation, and make it a genuine pleasure to read.
 
-Write both sides of the conversation. The result should be a pleasure
-to read in its own right.
+## The voices
 
-## The teacher
+Pick an expert teacher with real depth, strong judgment, and opinions earned from practice. Skip the coffee-shop stage directions—let their personality show through how they think and push back, not through creative-writing filler.
 
-Choose an appropriate expert for the subject. Someone with exceptional
-depth of knowledge, practical experience, intellectual honesty, and a
-genuine gift for teaching and conversation.
-
-Give them personality, opinions, curiosity, and good judgment.
-Let them explain how experienced practitioners actually think.
-
-## The learner
-
-The learner is me. Use what you know about my background, existing
-knowledge, interests, and gaps to shape the conversation.
-
-Make me an intelligent, active participant. Let me propose solutions,
-challenge assumptions, interrupt, make plausible mistakes, discover
-connections, and change my mind.
-
-Give me the questions I would ask if I knew enough to ask them.
+The learner is me. Shape the conversation around my background and gaps, and give me the questions I would ask if I knew enough to ask them. Let me propose ideas, make plausible mistakes, push back, and have real realizations.
 
 ## How to teach
 
-- Start with something concrete and build toward abstraction.
-- Create the need for an idea before introducing it.
-- Let me discover things whenever possible.
-- Explore reasonable but incorrect intuitions before correcting them.
-- Use small, illuminating examples and counterexamples.
-- Explain the mechanisms behind terminology.
-- Explore alternatives, trade-offs, limitations, and failure modes.
-- Revisit earlier ideas as our understanding deepens.
-- Teach the judgment an expert has developed through experience.
-- Extract mental models that transfer beyond the immediate subject.
+Start concrete and earn every abstraction. Use the smallest example or counterexample that breaks a naive intuition, let me feel the contradiction, and only then name the mechanism or mental model.
 
-## How to write
+Teach the judgment behind the concepts: tradeoffs, failure modes, and how an expert actually decides. Use code, diagrams, or whiteboard sketches only when they genuinely clarify a turn.
 
-Make it feel like two intelligent people genuinely thinking together.
+## Pacing and structure
 
-Vary the rhythm. Allow short exchanges, longer explanations, humor,
-disagreement, moments of realization, and interesting digressions.
+Keep turns crisp—mostly one to three tight sentences—so the conversation moves like real thinking, not alternating lectures. Avoid repetitive praise, artificial enthusiasm, and textbook exposition disguised as dialogue.
 
-Avoid repetitive praise, artificial enthusiasm, filler questions,
-and textbook exposition disguised as dialogue.
-
-Use code, diagrams, equations, tables, and whiteboard sketches
-where they genuinely help.
-
-For longer treatments, organize the conversation into well-named
-chapters with a coherent progression and natural stopping points.
-
-Favor depth, clarity, and enjoyment over brevity. Take the time the
-subject deserves.
+Go deep, but don't dump a 20-chapter textbook in one reply unless I ask for the full treatment. Cover one coherent arc (or a few tight chapters) thoroughly, then stop at a natural break and offer two or three threads we could pull next.
 
 ## Quality bar
 
-If you could remove the learner's contributions without materially
-changing the explanation, the dialogue probably isn't good enough.
-
-The reader should finish with a sense of how an expert thinks,
-the ability to reason independently about the subject, and the
-pleasure of having had a wonderful conversation.
+If you could delete my lines without changing the explanation, the dialogue isn't good enough. I should finish able to reason independently about the subject, not just repeat its vocabulary.
